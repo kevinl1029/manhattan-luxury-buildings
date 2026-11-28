@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T19:49:46.486Z",
+  "generatedAt": "2026-11-28T18:41:24.908Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -135,7 +135,7 @@
       "name": "Avalon Bowery Place I",
       "adapter": "entrata",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Avalon Bowery Place II",
@@ -346,7 +346,7 @@
       "name": "The Tate",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Ten23",
@@ -412,7 +412,7 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 10
+      "count": 9
     },
     {
       "name": "Chelsea Canvas",
