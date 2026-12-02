@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:55:59.163Z",
+  "generatedAt": "2026-12-02T08:28:10.131Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -376,7 +376,7 @@
       "name": "Abington House",
       "adapter": "related",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Highline 537",
@@ -412,7 +412,7 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 10
+      "count": 8
     },
     {
       "name": "Chelsea Canvas",
