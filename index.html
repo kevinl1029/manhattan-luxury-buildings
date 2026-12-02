@@ -660,11 +660,16 @@ async function positronStyle(){
   const q = u => u + (u.includes("?") ? "&" : "?") + "key=" + CARTO_KEY;
   style.glyphs = q(style.glyphs);
   style.sprite = q(style.sprite);
-  const src = style.sources.carto;
-  const tj = await (await fetch(q(src.url))).json();
-  src.tiles = tj.tiles.map(q);
-  src.attribution = tj.attribution;
-  delete src.url;
+  // CARTO has renamed the source (carto → protomaps) and switched between TileJSON `url` and inline `tiles`; handle both
+  for (const src of Object.values(style.sources)){
+    if (src.url){
+      const tj = await (await fetch(q(src.url))).json();
+      src.tiles = tj.tiles;
+      src.attribution = src.attribution || tj.attribution;
+      delete src.url;
+    }
+    if (src.tiles) src.tiles = src.tiles.map(q);
+  }
   const ROAD_ZOOM = {roadname_major:12, roadname_pri:13, roadname_sec:13.5, roadname_minor:14};
   for (const l of style.layers){
     if (ROAD_ZOOM[l.id] == null) continue;
