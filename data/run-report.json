@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:28:10.131Z",
+  "generatedAt": "2026-12-03T13:06:51.077Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -33,7 +33,7 @@
       "name": "The Essex",
       "adapter": "jonah",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "The Artisan",
@@ -328,7 +328,7 @@
       "name": "The Westminster",
       "adapter": "related",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Chelsea Landmark",
@@ -358,7 +358,7 @@
       "name": "The Caledonia",
       "adapter": "related",
       "status": "ok",
-      "count": 1
+      "count": 3
     },
     {
       "name": "AVA High Line",
@@ -412,13 +412,13 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Chelsea Canvas",
       "adapter": "wordpress",
       "status": "ok",
-      "count": 2
+      "count": 4
     },
     {
       "name": "Instrata Gramercy",
@@ -712,7 +712,7 @@
       "name": "Tribeca Park",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Tribeca Bridge Tower",
