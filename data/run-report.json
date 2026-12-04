@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:06:51.077Z",
+  "generatedAt": "2026-12-04T19:36:49.616Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -152,8 +152,9 @@
     {
       "name": "The Adele",
       "adapter": "wordpress",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "timeout after 45000ms"
     },
     {
       "name": "250 E Houston (Red Square)",
@@ -286,7 +287,7 @@
       "name": "110 Horatio Street",
       "adapter": "rockrose",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "The Printing House",
@@ -370,7 +371,7 @@
       "name": "Avalon West Chelsea",
       "adapter": "entrata",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Abington House",
@@ -412,7 +413,7 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     {
       "name": "Chelsea Canvas",
@@ -712,7 +713,7 @@
       "name": "Tribeca Park",
       "adapter": "related",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Tribeca Bridge Tower",
