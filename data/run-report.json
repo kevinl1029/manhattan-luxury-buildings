@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:36:49.616Z",
+  "generatedAt": "2026-12-05T19:06:01.327Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -45,7 +45,7 @@
       "name": "The Ludlow",
       "adapter": "jonah",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "The Chrystie",
@@ -135,7 +135,7 @@
       "name": "Avalon Bowery Place I",
       "adapter": "entrata",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Avalon Bowery Place II",
@@ -152,9 +152,8 @@
     {
       "name": "The Adele",
       "adapter": "wordpress",
-      "status": "error",
-      "count": 0,
-      "error": "timeout after 45000ms"
+      "status": "ok",
+      "count": 0
     },
     {
       "name": "250 E Houston (Red Square)",
@@ -237,9 +236,8 @@
     {
       "name": "298 Mulberry",
       "adapter": "jonah",
-      "status": "error",
-      "count": 0,
-      "error": "HTTP 403 for https://www.298mulberryst.com/floorplans/"
+      "status": "ok",
+      "count": 0
     },
     {
       "name": "227 Mulberry",
@@ -298,8 +296,9 @@
     {
       "name": "756 Washington",
       "adapter": "generic",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "timeout after 45000ms"
     },
     {
       "name": "56 Seventh Avenue",
@@ -371,7 +370,7 @@
       "name": "Avalon West Chelsea",
       "adapter": "entrata",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Abington House",
@@ -575,7 +574,7 @@
       "name": "Tribeca Tower",
       "adapter": "related",
       "status": "ok",
-      "count": 0
+      "count": 1
     },
     {
       "name": "Truffles Tribeca",
