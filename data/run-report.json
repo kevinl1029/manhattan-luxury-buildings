@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:18:12.154Z",
+  "generatedAt": "2026-12-08T22:14:19.840Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -39,7 +39,7 @@
       "name": "The Artisan",
       "adapter": "jonah",
       "status": "ok",
-      "count": 3
+      "count": 5
     },
     {
       "name": "The Ludlow",
@@ -135,7 +135,7 @@
       "name": "Avalon Bowery Place I",
       "adapter": "entrata",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Avalon Bowery Place II",
