@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T19:03:34.913Z",
-  "count": 71,
+  "generatedAt": "2026-12-08T00:18:12.154Z",
+  "count": 73,
   "byBuilding": {
     "The Rollins": 6,
     "The Essex": 3,
@@ -13,11 +13,11 @@
     "101 West 15th Street": 3,
     "The Westminster": 4,
     "The Tate": 2,
-    "The Caledonia": 3,
+    "The Caledonia": 4,
     "AVA High Line": 6,
     "Avalon West Chelsea": 5,
     "Abington House": 2,
-    "Ruby Chelsea": 7,
+    "Ruby Chelsea": 8,
     "Chelsea Canvas": 4,
     "Tribeca Tower": 1,
     "Liberty House": 1,
@@ -41,7 +41,7 @@
       "beds": 2,
       "baths": 1,
       "sqft": 897,
-      "price": 8065,
+      "price": 7965,
       "availability": "Available Now",
       "source": "jonah",
       "url": "https://therollinsnyc.com/floorplans/unit-52d8166ade1d83234b21611513102632/"
@@ -185,7 +185,7 @@
       "baths": 1,
       "sqft": 420,
       "price": 5330,
-      "availability": "Dec 07",
+      "availability": "Dec 09",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -206,8 +206,8 @@
       "beds": 1,
       "baths": 1,
       "sqft": 667,
-      "price": 7061,
-      "availability": "Dec 07",
+      "price": 7196,
+      "availability": "Dec 09",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -217,7 +217,7 @@
       "beds": 1,
       "baths": 1,
       "sqft": 747,
-      "price": 8043,
+      "price": 8048,
       "availability": "Dec 25",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
@@ -422,23 +422,23 @@
     },
     {
       "building": "The Westminster",
-      "unit": "The Westminster: 1 Bedroom, 1 Bath",
-      "beds": 1,
-      "baths": 1,
-      "sqft": null,
-      "price": 7395,
-      "availability": "12/21",
-      "source": "related",
-      "url": "http://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-westminster"
-    },
-    {
-      "building": "The Westminster",
       "unit": "The Westminster: Studio, 1 Bath",
       "beds": 0,
       "baths": 1,
       "sqft": null,
       "price": 5295,
       "availability": "12/28",
+      "source": "related",
+      "url": "http://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-westminster"
+    },
+    {
+      "building": "The Westminster",
+      "unit": "The Westminster: 1 Bedroom, 1 Bath",
+      "beds": 1,
+      "baths": 1,
+      "sqft": null,
+      "price": 7295,
+      "availability": "01/20",
       "source": "related",
       "url": "http://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-westminster"
     },
@@ -498,13 +498,24 @@
       "url": "http://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-caledonia"
     },
     {
+      "building": "The Caledonia",
+      "unit": "The Caledonia: 2 Bedroom, 2 Bath",
+      "beds": 2,
+      "baths": 2,
+      "sqft": null,
+      "price": 10195,
+      "availability": "01/15",
+      "source": "related",
+      "url": "http://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-caledonia"
+    },
+    {
       "building": "AVA High Line",
       "unit": "Studio • 1 bath • 525 sqft",
       "beds": 0,
       "baths": 1,
       "sqft": 525,
-      "price": 4438,
-      "availability": "Dec 07",
+      "price": 4478,
+      "availability": "Dec 09",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -514,7 +525,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4443,
+      "price": 4483,
       "availability": "Jan 01",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
@@ -525,7 +536,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 522,
-      "price": 4463,
+      "price": 4498,
       "availability": "Dec 16",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
@@ -536,8 +547,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 522,
-      "price": 4468,
-      "availability": "Dec 07",
+      "price": 4508,
+      "availability": "Dec 09",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -547,8 +558,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4488,
-      "availability": "Dec 07",
+      "price": 4528,
+      "availability": "Dec 09",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -558,21 +569,10 @@
       "beds": 0,
       "baths": 1,
       "sqft": 587,
-      "price": 4655,
+      "price": 4695,
       "availability": "Jan 12",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
-    },
-    {
-      "building": "Avalon West Chelsea",
-      "unit": "Studio • 1 bath • 453 sqft",
-      "beds": 0,
-      "baths": 1,
-      "sqft": 453,
-      "price": 4365,
-      "availability": "Dec 07",
-      "source": "entrata",
-      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
     {
       "building": "Avalon West Chelsea",
@@ -587,12 +587,23 @@
     },
     {
       "building": "Avalon West Chelsea",
+      "unit": "Studio • 1 bath • 453 sqft",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 453,
+      "price": 4490,
+      "availability": "Dec 09",
+      "source": "entrata",
+      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
+    },
+    {
+      "building": "Avalon West Chelsea",
       "unit": "1 bed • 1 bath • 655 sqft",
       "beds": 1,
       "baths": 1,
       "sqft": 655,
       "price": 5625,
-      "availability": "Dec 07",
+      "availability": "Dec 09",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -603,7 +614,7 @@
       "baths": 1,
       "sqft": 730,
       "price": 5882,
-      "availability": "Dec 07",
+      "availability": "Dec 09",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -613,7 +624,7 @@
       "beds": 2,
       "baths": 2,
       "sqft": 1153,
-      "price": 8355,
+      "price": 8450,
       "availability": "Dec 11",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
@@ -642,44 +653,44 @@
     },
     {
       "building": "Ruby Chelsea",
-      "unit": "S-04L",
+      "unit": "S-02G",
       "beds": 0,
       "baths": 1,
       "sqft": null,
-      "price": 4562,
-      "availability": "2/8/2027",
-      "source": "rose",
-      "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
-    },
-    {
-      "building": "Ruby Chelsea",
-      "unit": "N-05M",
-      "beds": 0,
-      "baths": 1,
-      "sqft": null,
-      "price": 4572,
-      "availability": "12/28/2026",
-      "source": "rose",
-      "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
-    },
-    {
-      "building": "Ruby Chelsea",
-      "unit": "N-14K",
-      "beds": 0,
-      "baths": 1,
-      "sqft": null,
-      "price": 4717,
+      "price": 4447,
       "availability": "Immediate",
       "source": "rose",
       "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
     },
     {
       "building": "Ruby Chelsea",
-      "unit": "N-19P",
+      "unit": "N-12D",
       "beds": 0,
       "baths": 1,
       "sqft": null,
-      "price": 4912,
+      "price": 4617,
+      "availability": "Immediate",
+      "source": "rose",
+      "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
+    },
+    {
+      "building": "Ruby Chelsea",
+      "unit": "N-02M",
+      "beds": 0,
+      "baths": 1,
+      "sqft": null,
+      "price": 4722,
+      "availability": "Immediate",
+      "source": "rose",
+      "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
+    },
+    {
+      "building": "Ruby Chelsea",
+      "unit": "N-18P",
+      "beds": 0,
+      "baths": 1,
+      "sqft": null,
+      "price": 4802,
       "availability": "Immediate",
       "source": "rose",
       "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
@@ -697,12 +708,23 @@
     },
     {
       "building": "Ruby Chelsea",
-      "unit": "N-09B",
+      "unit": "S-02H",
       "beds": 1,
       "baths": 1,
       "sqft": null,
-      "price": 7238,
-      "availability": "2/19/2027",
+      "price": 7003,
+      "availability": "1/7/2027",
+      "source": "rose",
+      "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
+    },
+    {
+      "building": "Ruby Chelsea",
+      "unit": "N-03B",
+      "beds": 1,
+      "baths": 1,
+      "sqft": null,
+      "price": 7178,
+      "availability": "Immediate",
       "source": "rose",
       "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
     },
@@ -801,7 +823,7 @@
       "baths": 1.5,
       "sqft": null,
       "price": 7795,
-      "availability": "01/07",
+      "availability": "12/12",
       "source": "related",
       "url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/tribeca-battery-park-city/tribeca-park"
     }
