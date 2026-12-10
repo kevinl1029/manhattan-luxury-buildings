@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:14:19.840Z",
+  "generatedAt": "2026-12-10T01:17:36.873Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -21,7 +21,7 @@
       "name": "The Rollins",
       "adapter": "jonah",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "name": "The Suffolk",
@@ -33,7 +33,7 @@
       "name": "The Essex",
       "adapter": "jonah",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "name": "The Artisan",
@@ -45,7 +45,7 @@
       "name": "The Ludlow",
       "adapter": "jonah",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "The Chrystie",
@@ -274,7 +274,7 @@
       "name": "The Archive",
       "adapter": "rockrose",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "name": "600 Washington",
@@ -322,7 +322,7 @@
       "name": "101 West 15th Street",
       "adapter": "stonehenge",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "The Westminster",
@@ -376,7 +376,7 @@
       "name": "Abington House",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Highline 537",
@@ -712,7 +712,7 @@
       "name": "Tribeca Park",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Tribeca Bridge Tower",
