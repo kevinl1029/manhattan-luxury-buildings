@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:17:36.873Z",
+  "generatedAt": "2026-12-11T04:06:07.747Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -412,13 +412,13 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Chelsea Canvas",
       "adapter": "wordpress",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Instrata Gramercy",
@@ -712,7 +712,7 @@
       "name": "Tribeca Park",
       "adapter": "related",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Tribeca Bridge Tower",
