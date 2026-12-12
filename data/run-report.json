@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:06:07.747Z",
+  "generatedAt": "2026-12-12T03:59:16.289Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -39,7 +39,7 @@
       "name": "The Artisan",
       "adapter": "jonah",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "The Ludlow",
@@ -224,8 +224,9 @@
     {
       "name": "The Houston",
       "adapter": "wordpress",
-      "status": "ok",
-      "count": 6
+      "status": "error",
+      "count": 0,
+      "error": "timeout after 44999ms"
     },
     {
       "name": "The East",
@@ -328,7 +329,7 @@
       "name": "The Westminster",
       "adapter": "related",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Chelsea Landmark",
@@ -376,7 +377,7 @@
       "name": "Abington House",
       "adapter": "related",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Highline 537",
@@ -412,7 +413,7 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Chelsea Canvas",
