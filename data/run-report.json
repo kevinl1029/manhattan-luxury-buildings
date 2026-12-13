@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:59:16.289Z",
+  "generatedAt": "2026-12-13T02:35:23.891Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -224,9 +224,8 @@
     {
       "name": "The Houston",
       "adapter": "wordpress",
-      "status": "error",
-      "count": 0,
-      "error": "timeout after 44999ms"
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "The East",
@@ -275,7 +274,7 @@
       "name": "The Archive",
       "adapter": "rockrose",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "name": "600 Washington",
@@ -365,7 +364,7 @@
       "name": "AVA High Line",
       "adapter": "entrata",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Avalon West Chelsea",
