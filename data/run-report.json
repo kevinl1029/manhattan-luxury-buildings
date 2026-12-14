@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:35:23.891Z",
+  "generatedAt": "2026-12-14T02:21:31.689Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -412,7 +412,7 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Chelsea Canvas",
