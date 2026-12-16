@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:58:56.108Z",
+  "generatedAt": "2026-12-16T20:11:25.821Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -20,9 +20,8 @@
     {
       "name": "The Rollins",
       "adapter": "jonah",
-      "status": "error",
-      "count": 0,
-      "error": "HTTP 403 for https://therollinsnyc.com/floorplans/"
+      "status": "ok",
+      "count": 6
     },
     {
       "name": "The Suffolk",
@@ -33,23 +32,20 @@
     {
       "name": "The Essex",
       "adapter": "jonah",
-      "status": "error",
-      "count": 0,
-      "error": "HTTP 403 for https://theessexnyc.com/floorplans/"
+      "status": "ok",
+      "count": 3
     },
     {
       "name": "The Artisan",
       "adapter": "jonah",
-      "status": "error",
-      "count": 0,
-      "error": "HTTP 403 for https://theartisannyc.com/floorplans/"
+      "status": "ok",
+      "count": 5
     },
     {
       "name": "The Ludlow",
       "adapter": "jonah",
-      "status": "error",
-      "count": 0,
-      "error": "HTTP 403 for https://www.theludlownyc.com/floorplans/"
+      "status": "ok",
+      "count": 0
     },
     {
       "name": "The Chrystie",
@@ -332,7 +328,7 @@
       "name": "The Westminster",
       "adapter": "related",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Chelsea Landmark",
@@ -368,7 +364,7 @@
       "name": "AVA High Line",
       "adapter": "entrata",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Avalon West Chelsea",
@@ -380,7 +376,7 @@
       "name": "Abington House",
       "adapter": "related",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Highline 537",
