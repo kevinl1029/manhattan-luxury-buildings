@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:14:24.763Z",
+  "generatedAt": "2026-12-16T04:58:56.108Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -20,8 +20,9 @@
     {
       "name": "The Rollins",
       "adapter": "jonah",
-      "status": "ok",
-      "count": 5
+      "status": "error",
+      "count": 0,
+      "error": "HTTP 403 for https://therollinsnyc.com/floorplans/"
     },
     {
       "name": "The Suffolk",
@@ -32,20 +33,23 @@
     {
       "name": "The Essex",
       "adapter": "jonah",
-      "status": "ok",
-      "count": 3
+      "status": "error",
+      "count": 0,
+      "error": "HTTP 403 for https://theessexnyc.com/floorplans/"
     },
     {
       "name": "The Artisan",
       "adapter": "jonah",
-      "status": "ok",
-      "count": 6
+      "status": "error",
+      "count": 0,
+      "error": "HTTP 403 for https://theartisannyc.com/floorplans/"
     },
     {
       "name": "The Ludlow",
       "adapter": "jonah",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "HTTP 403 for https://www.theludlownyc.com/floorplans/"
     },
     {
       "name": "The Chrystie",
@@ -274,7 +278,7 @@
       "name": "The Archive",
       "adapter": "rockrose",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "name": "600 Washington",
@@ -358,25 +362,25 @@
       "name": "The Caledonia",
       "adapter": "related",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "AVA High Line",
       "adapter": "entrata",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Avalon West Chelsea",
       "adapter": "entrata",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Abington House",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Highline 537",
@@ -412,13 +416,13 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Chelsea Canvas",
       "adapter": "wordpress",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Instrata Gramercy",
@@ -670,7 +674,7 @@
       "name": "Liberty House",
       "adapter": "generic",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Le Rivage",
