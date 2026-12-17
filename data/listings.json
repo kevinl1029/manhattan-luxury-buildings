@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T20:11:25.821Z",
-  "count": 67,
+  "generatedAt": "2026-12-17T17:05:16.276Z",
+  "count": 68,
   "byBuilding": {
     "The Rollins": 6,
     "The Essex": 3,
@@ -8,7 +8,7 @@
     "Avalon Bowery Place I": 6,
     "The Houston": 6,
     "The Archive": 5,
-    "110 Horatio Street": 3,
+    "110 Horatio Street": 4,
     "101 West 15th Street": 2,
     "The Westminster": 2,
     "The Tate": 2,
@@ -182,7 +182,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 431,
-      "price": 5075,
+      "price": 4970,
       "availability": "Feb 18",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
@@ -193,7 +193,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 431,
-      "price": 5175,
+      "price": 5070,
       "availability": "Feb 04",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
@@ -204,8 +204,19 @@
       "beds": 0,
       "baths": 1,
       "sqft": 420,
-      "price": 5240,
-      "availability": "Dec 17",
+      "price": 5135,
+      "availability": "Dec 18",
+      "source": "entrata",
+      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
+    },
+    {
+      "building": "Avalon Bowery Place I",
+      "unit": "Studio • 1 bath • 431 sqft • Renovated Package I",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 431,
+      "price": 5595,
+      "availability": "Jan 27",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -215,7 +226,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 493,
-      "price": 5925,
+      "price": 5820,
       "availability": "Jan 26",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
@@ -226,19 +237,8 @@
       "beds": 1,
       "baths": 1,
       "sqft": 667,
-      "price": 7221,
-      "availability": "Dec 17",
-      "source": "entrata",
-      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
-    },
-    {
-      "building": "Avalon Bowery Place I",
-      "unit": "1 bed • 1 bath • 723 sqft • Signature Collection",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 723,
-      "price": 7360,
-      "availability": "Jan 25",
+      "price": 7216,
+      "availability": "Dec 18",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -397,6 +397,17 @@
       "url": "https://rockrose.com/listing/522-2/"
     },
     {
+      "building": "110 Horatio Street",
+      "unit": "#521",
+      "beds": 1,
+      "baths": 1,
+      "sqft": null,
+      "price": 7495,
+      "availability": null,
+      "source": "rockrose",
+      "url": "https://rockrose.com/listing/521-5/"
+    },
+    {
       "building": "101 West 15th Street",
       "unit": "112",
       "beds": 1,
@@ -490,8 +501,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 525,
-      "price": 4323,
-      "availability": "Dec 17",
+      "price": 4303,
+      "availability": "Dec 18",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -501,7 +512,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4343,
+      "price": 4323,
       "availability": "Jan 01",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
@@ -512,8 +523,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 522,
-      "price": 4353,
-      "availability": "Dec 17",
+      "price": 4333,
+      "availability": "Dec 18",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -523,8 +534,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4373,
-      "availability": "Dec 17",
+      "price": 4353,
+      "availability": "Dec 18",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -534,8 +545,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 543,
-      "price": 4550,
-      "availability": "Dec 17",
+      "price": 4530,
+      "availability": "Dec 18",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -557,7 +568,7 @@
       "baths": 1,
       "sqft": 453,
       "price": 4510,
-      "availability": "Dec 17",
+      "availability": "Dec 18",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -568,7 +579,7 @@
       "baths": 1,
       "sqft": 655,
       "price": 5625,
-      "availability": "Dec 17",
+      "availability": "Dec 18",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -579,7 +590,7 @@
       "baths": 1,
       "sqft": 730,
       "price": 5882,
-      "availability": "Dec 17",
+      "availability": "Dec 18",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
