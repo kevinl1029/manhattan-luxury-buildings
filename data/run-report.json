@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:05:16.276Z",
+  "generatedAt": "2026-12-18T16:38:36.923Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -39,7 +39,7 @@
       "name": "The Artisan",
       "adapter": "jonah",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "name": "The Ludlow",
@@ -275,7 +275,7 @@
       "name": "The Archive",
       "adapter": "rockrose",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "name": "600 Washington",
@@ -371,7 +371,7 @@
       "name": "Avalon West Chelsea",
       "adapter": "entrata",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Abington House",
@@ -713,7 +713,7 @@
       "name": "Tribeca Park",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Tribeca Bridge Tower",
