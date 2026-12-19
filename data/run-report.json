@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:38:36.923Z",
+  "generatedAt": "2026-12-19T15:43:42.199Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -21,7 +21,7 @@
       "name": "The Rollins",
       "adapter": "jonah",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "name": "The Suffolk",
@@ -33,13 +33,13 @@
       "name": "The Essex",
       "adapter": "jonah",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "name": "The Artisan",
       "adapter": "jonah",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "The Ludlow",
@@ -323,13 +323,13 @@
       "name": "101 West 15th Street",
       "adapter": "stonehenge",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "The Westminster",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Chelsea Landmark",
@@ -365,13 +365,13 @@
       "name": "AVA High Line",
       "adapter": "entrata",
       "status": "ok",
-      "count": 5
+      "count": 0
     },
     {
       "name": "Avalon West Chelsea",
       "adapter": "entrata",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Abington House",
