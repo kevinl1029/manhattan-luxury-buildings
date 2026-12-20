@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:43:42.199Z",
+  "generatedAt": "2026-12-20T15:59:07.009Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -323,7 +323,7 @@
       "name": "101 West 15th Street",
       "adapter": "stonehenge",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "The Westminster",
@@ -347,7 +347,7 @@
       "name": "The Tate",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Ten23",
@@ -365,7 +365,7 @@
       "name": "AVA High Line",
       "adapter": "entrata",
       "status": "ok",
-      "count": 0
+      "count": 5
     },
     {
       "name": "Avalon West Chelsea",
@@ -413,7 +413,7 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     {
       "name": "Chelsea Canvas",

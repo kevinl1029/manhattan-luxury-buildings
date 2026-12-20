@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T15:43:42.199Z",
-  "count": 63,
+  "generatedAt": "2026-12-20T15:59:07.009Z",
+  "count": 65,
   "byBuilding": {
     "The Rollins": 7,
     "The Essex": 4,
@@ -9,13 +9,13 @@
     "The Houston": 6,
     "The Archive": 4,
     "110 Horatio Street": 4,
-    "101 West 15th Street": 1,
     "The Westminster": 3,
-    "The Tate": 2,
+    "The Tate": 1,
     "The Caledonia": 2,
+    "AVA High Line": 5,
     "Avalon West Chelsea": 6,
     "Abington House": 2,
-    "Ruby Chelsea": 9,
+    "Ruby Chelsea": 8,
     "Chelsea Canvas": 2,
     "Tribeca Tower": 1,
     "Tribeca Park": 1
@@ -204,7 +204,18 @@
       "baths": 1,
       "sqft": 420,
       "price": 5135,
-      "availability": "Dec 20",
+      "availability": "Dec 21",
+      "source": "entrata",
+      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
+    },
+    {
+      "building": "Avalon Bowery Place I",
+      "unit": "Studio • 1 bath • 513 sqft • Classic Package",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 513,
+      "price": 5270,
+      "availability": "Jan 28",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -227,17 +238,6 @@
       "sqft": 493,
       "price": 5820,
       "availability": "Jan 26",
-      "source": "entrata",
-      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
-    },
-    {
-      "building": "Avalon Bowery Place I",
-      "unit": "1 bed • 1 bath • 667 sqft • Signature Collection",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 667,
-      "price": 7221,
-      "availability": "Dec 20",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -309,14 +309,14 @@
     },
     {
       "building": "The Archive",
-      "unit": "#505",
+      "unit": "#306",
       "beds": 0,
       "baths": 2,
       "sqft": null,
-      "price": 8695,
+      "price": 8295,
       "availability": null,
       "source": "rockrose",
-      "url": "https://rockrose.com/listing/505-7/"
+      "url": "https://rockrose.com/listing/306-4/"
     },
     {
       "building": "The Archive",
@@ -331,17 +331,6 @@
     },
     {
       "building": "The Archive",
-      "unit": "#306",
-      "beds": 0,
-      "baths": 2,
-      "sqft": null,
-      "price": 8295,
-      "availability": null,
-      "source": "rockrose",
-      "url": "https://rockrose.com/listing/306-4/"
-    },
-    {
-      "building": "The Archive",
       "unit": "#739",
       "beds": 0,
       "baths": 1,
@@ -352,15 +341,15 @@
       "url": "https://rockrose.com/listing/739/"
     },
     {
-      "building": "110 Horatio Street",
-      "unit": "#215",
+      "building": "The Archive",
+      "unit": "#505",
       "beds": 0,
-      "baths": 1,
+      "baths": 2,
       "sqft": null,
-      "price": 5325,
+      "price": 8695,
       "availability": null,
       "source": "rockrose",
-      "url": "https://rockrose.com/listing/215-2/"
+      "url": "https://rockrose.com/listing/505-7/"
     },
     {
       "building": "110 Horatio Street",
@@ -386,6 +375,17 @@
     },
     {
       "building": "110 Horatio Street",
+      "unit": "#215",
+      "beds": 0,
+      "baths": 1,
+      "sqft": null,
+      "price": 5325,
+      "availability": null,
+      "source": "rockrose",
+      "url": "https://rockrose.com/listing/215-2/"
+    },
+    {
+      "building": "110 Horatio Street",
       "unit": "#521",
       "beds": 1,
       "baths": 1,
@@ -394,17 +394,6 @@
       "availability": null,
       "source": "rockrose",
       "url": "https://rockrose.com/listing/521-5/"
-    },
-    {
-      "building": "101 West 15th Street",
-      "unit": "110",
-      "beds": 0,
-      "baths": 1,
-      "sqft": 485,
-      "price": 5495,
-      "availability": null,
-      "source": "stonehenge",
-      "url": "https://www.stonehengenyc.com/apartments/555sixth-110"
     },
     {
       "building": "The Westminster",
@@ -451,17 +440,6 @@
       "url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-tate"
     },
     {
-      "building": "The Tate",
-      "unit": "The Tate: Alcove Studio, 1 Bath",
-      "beds": 0.5,
-      "baths": 1,
-      "sqft": null,
-      "price": 5395,
-      "availability": "12/28",
-      "source": "related",
-      "url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-tate"
-    },
-    {
       "building": "The Caledonia",
       "unit": "The Caledonia: Studio, 1 Bath",
       "beds": 0,
@@ -484,13 +462,68 @@
       "url": "http://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-caledonia"
     },
     {
+      "building": "AVA High Line",
+      "unit": "Studio • 1 bath • 525 sqft",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 525,
+      "price": 4293,
+      "availability": "Dec 21",
+      "source": "entrata",
+      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
+    },
+    {
+      "building": "AVA High Line",
+      "unit": "Studio • 1 bath • 522 sqft",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 522,
+      "price": 4323,
+      "availability": "Dec 21",
+      "source": "entrata",
+      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
+    },
+    {
+      "building": "AVA High Line",
+      "unit": "Studio • 1 bath • 520 sqft",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 520,
+      "price": 4343,
+      "availability": "Dec 21",
+      "source": "entrata",
+      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
+    },
+    {
+      "building": "AVA High Line",
+      "unit": "Studio • 1 bath • 543 sqft",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 543,
+      "price": 4445,
+      "availability": "Dec 21",
+      "source": "entrata",
+      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
+    },
+    {
+      "building": "AVA High Line",
+      "unit": "Studio • 1 bath • 587 sqft",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 587,
+      "price": 4515,
+      "availability": "Jan 12",
+      "source": "entrata",
+      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
+    },
+    {
       "building": "Avalon West Chelsea",
       "unit": "Studio • 1 bath • 453 sqft",
       "beds": 0,
       "baths": 1,
       "sqft": 453,
-      "price": 4370,
-      "availability": "Dec 20",
+      "price": 4365,
+      "availability": "Dec 21",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -534,7 +567,7 @@
       "baths": 1,
       "sqft": 655,
       "price": 5625,
-      "availability": "Dec 20",
+      "availability": "Dec 21",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -545,7 +578,7 @@
       "baths": 1,
       "sqft": 730,
       "price": 5882,
-      "availability": "Dec 20",
+      "availability": "Dec 21",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -555,8 +588,8 @@
       "beds": 0.5,
       "baths": 1,
       "sqft": null,
-      "price": 5525,
-      "availability": "12/24",
+      "price": 4995,
+      "availability": "01/16",
       "source": "related",
       "url": "http://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/abington-house"
     },
@@ -578,17 +611,6 @@
       "baths": 1,
       "sqft": null,
       "price": 4447,
-      "availability": "Immediate",
-      "source": "rose",
-      "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
-    },
-    {
-      "building": "Ruby Chelsea",
-      "unit": "N-12D",
-      "beds": 0,
-      "baths": 1,
-      "sqft": null,
-      "price": 4617,
       "availability": "Immediate",
       "source": "rose",
       "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
