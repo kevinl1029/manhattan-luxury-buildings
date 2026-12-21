@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T15:59:07.009Z",
-  "count": 65,
+  "generatedAt": "2026-12-21T20:04:37.062Z",
+  "count": 64,
   "byBuilding": {
-    "The Rollins": 7,
-    "The Essex": 4,
+    "The Rollins": 6,
+    "The Essex": 3,
     "The Artisan": 3,
     "Avalon Bowery Place I": 6,
     "The Houston": 6,
@@ -17,7 +17,7 @@
     "Abington House": 2,
     "Ruby Chelsea": 8,
     "Chelsea Canvas": 2,
-    "Tribeca Tower": 1,
+    "Tribeca Tower": 2,
     "Tribeca Park": 1
   },
   "listings": [
@@ -88,17 +88,6 @@
       "url": "https://therollinsnyc.com/floorplans/unit-27486b26c033890ff758ab7bbc3d962b/"
     },
     {
-      "building": "The Rollins",
-      "unit": "16E",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 685,
-      "price": 5765,
-      "availability": "Available Dec 31",
-      "source": "jonah",
-      "url": "https://therollinsnyc.com/floorplans/unit-cafb5ed6293dc74c2db0270219300b67/"
-    },
-    {
       "building": "The Essex",
       "unit": "1809",
       "beds": 3,
@@ -116,20 +105,9 @@
       "baths": 2,
       "sqft": 901,
       "price": 7775,
-      "availability": "Available Dec 21",
+      "availability": "Available Now",
       "source": "jonah",
       "url": "https://theessexnyc.com/floorplans/unit-9737a90a8953364e2d1fbba458204a30/"
-    },
-    {
-      "building": "The Essex",
-      "unit": "2510",
-      "beds": 0,
-      "baths": 1,
-      "sqft": 492,
-      "price": 4725,
-      "availability": "Available Dec 31",
-      "source": "jonah",
-      "url": "https://theessexnyc.com/floorplans/unit-44ac75c6f20c95f84928cda019df379f/"
     },
     {
       "building": "The Essex",
@@ -204,7 +182,7 @@
       "baths": 1,
       "sqft": 420,
       "price": 5135,
-      "availability": "Dec 21",
+      "availability": "Dec 22",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -457,7 +435,7 @@
       "baths": 1,
       "sqft": null,
       "price": 5850,
-      "availability": "01/15",
+      "availability": "01/07",
       "source": "related",
       "url": "http://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-caledonia"
     },
@@ -467,8 +445,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 525,
-      "price": 4293,
-      "availability": "Dec 21",
+      "price": 4278,
+      "availability": "Dec 22",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -478,8 +456,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 522,
-      "price": 4323,
-      "availability": "Dec 21",
+      "price": 4308,
+      "availability": "Dec 22",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -489,8 +467,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4343,
-      "availability": "Dec 21",
+      "price": 4328,
+      "availability": "Dec 22",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -500,8 +478,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 543,
-      "price": 4445,
-      "availability": "Dec 21",
+      "price": 4430,
+      "availability": "Dec 22",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -522,8 +500,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 453,
-      "price": 4365,
-      "availability": "Dec 21",
+      "price": 4345,
+      "availability": "Dec 22",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -567,7 +545,7 @@
       "baths": 1,
       "sqft": 655,
       "price": 5625,
-      "availability": "Dec 21",
+      "availability": "Dec 22",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -578,7 +556,7 @@
       "baths": 1,
       "sqft": 730,
       "price": 5882,
-      "availability": "Dec 21",
+      "availability": "Dec 22",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -721,6 +699,17 @@
       "baths": 1,
       "sqft": null,
       "price": 5845,
+      "availability": "Now",
+      "source": "related",
+      "url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/tribeca-battery-park-city/tribeca-tower"
+    },
+    {
+      "building": "Tribeca Tower",
+      "unit": "Tribeca Tower: Corner 1.5 Bedroom, 1.5 Bath",
+      "beds": 1.5,
+      "baths": 1.5,
+      "sqft": null,
+      "price": 8650,
       "availability": "Now",
       "source": "related",
       "url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/tribeca-battery-park-city/tribeca-tower"

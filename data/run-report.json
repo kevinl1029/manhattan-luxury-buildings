@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:59:07.009Z",
+  "generatedAt": "2026-12-21T20:04:37.062Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -21,7 +21,7 @@
       "name": "The Rollins",
       "adapter": "jonah",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "name": "The Suffolk",
@@ -33,7 +33,7 @@
       "name": "The Essex",
       "adapter": "jonah",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "The Artisan",
@@ -575,7 +575,7 @@
       "name": "Tribeca Tower",
       "adapter": "related",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Truffles Tribeca",
