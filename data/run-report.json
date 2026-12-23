@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:52:28.713Z",
+  "generatedAt": "2026-12-23T17:45:09.165Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -33,7 +33,7 @@
       "name": "The Essex",
       "adapter": "jonah",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "name": "The Artisan",
@@ -44,9 +44,8 @@
     {
       "name": "The Ludlow",
       "adapter": "jonah",
-      "status": "error",
-      "count": 0,
-      "error": "fetch failed"
+      "status": "ok",
+      "count": 0
     },
     {
       "name": "The Chrystie",
@@ -287,7 +286,7 @@
       "name": "110 Horatio Street",
       "adapter": "rockrose",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "name": "The Printing House",
@@ -347,7 +346,7 @@
       "name": "The Tate",
       "adapter": "related",
       "status": "ok",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Ten23",
@@ -365,7 +364,7 @@
       "name": "AVA High Line",
       "adapter": "entrata",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Avalon West Chelsea",
@@ -377,7 +376,7 @@
       "name": "Abington House",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Highline 537",
