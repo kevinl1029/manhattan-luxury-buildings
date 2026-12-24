@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:45:09.165Z",
+  "generatedAt": "2026-12-24T17:34:11.265Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -21,7 +21,7 @@
       "name": "The Rollins",
       "adapter": "jonah",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "name": "The Suffolk",
@@ -33,7 +33,7 @@
       "name": "The Essex",
       "adapter": "jonah",
       "status": "ok",
-      "count": 4
+      "count": 2
     },
     {
       "name": "The Artisan",
@@ -418,7 +418,7 @@
       "name": "Chelsea Canvas",
       "adapter": "wordpress",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Instrata Gramercy",

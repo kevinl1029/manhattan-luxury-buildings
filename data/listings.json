@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T17:45:09.165Z",
-  "count": 65,
+  "generatedAt": "2026-12-24T17:34:11.265Z",
+  "count": 61,
   "byBuilding": {
-    "The Rollins": 5,
-    "The Essex": 4,
+    "The Rollins": 4,
+    "The Essex": 2,
     "The Artisan": 3,
     "Avalon Bowery Place I": 6,
     "The Houston": 6,
@@ -16,7 +16,7 @@
     "Avalon West Chelsea": 6,
     "Abington House": 1,
     "Ruby Chelsea": 8,
-    "Chelsea Canvas": 2,
+    "Chelsea Canvas": 1,
     "Tribeca Tower": 2,
     "Tribeca Park": 1
   },
@@ -42,17 +42,6 @@
       "availability": "Available Now",
       "source": "jonah",
       "url": "https://therollinsnyc.com/floorplans/unit-52d8166ade1d83234b21611513102632/"
-    },
-    {
-      "building": "The Rollins",
-      "unit": "05A",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 897,
-      "price": 7365,
-      "availability": "Available Now",
-      "source": "jonah",
-      "url": "https://therollinsnyc.com/floorplans/unit-ead7e2a8082ee28850b5982239a95761/"
     },
     {
       "building": "The Rollins",
@@ -97,28 +86,6 @@
       "availability": "Available Now",
       "source": "jonah",
       "url": "https://theessexnyc.com/floorplans/unit-9737a90a8953364e2d1fbba458204a30/"
-    },
-    {
-      "building": "The Essex",
-      "unit": "2510",
-      "beds": 0,
-      "baths": 1,
-      "sqft": 492,
-      "price": 4725,
-      "availability": "Available Dec 31",
-      "source": "jonah",
-      "url": "https://theessexnyc.com/floorplans/unit-44ac75c6f20c95f84928cda019df379f/"
-    },
-    {
-      "building": "The Essex",
-      "unit": "2107",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 610,
-      "price": 5925,
-      "availability": "Available Dec 31",
-      "source": "jonah",
-      "url": "https://theessexnyc.com/floorplans/unit-887d3f9f9078bc63966934a3c2da33fc/"
     },
     {
       "building": "The Artisan",
@@ -182,7 +149,7 @@
       "baths": 1,
       "sqft": 420,
       "price": 5065,
-      "availability": "Dec 24",
+      "availability": "Dec 25",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -452,12 +419,23 @@
     },
     {
       "building": "AVA High Line",
+      "unit": "Studio • 1 bath • 619 sqft",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 619,
+      "price": 3954,
+      "availability": "Jan 18",
+      "source": "entrata",
+      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
+    },
+    {
+      "building": "AVA High Line",
       "unit": "Studio • 1 bath • 525 sqft",
       "beds": 0,
       "baths": 1,
       "sqft": 525,
-      "price": 4283,
-      "availability": "Dec 24",
+      "price": 4163,
+      "availability": "Dec 25",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -467,7 +445,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4308,
+      "price": 4188,
       "availability": "Jan 01",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
@@ -478,8 +456,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 522,
-      "price": 4313,
-      "availability": "Dec 24",
+      "price": 4193,
+      "availability": "Dec 25",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -489,8 +467,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4333,
-      "availability": "Dec 24",
+      "price": 4213,
+      "availability": "Dec 25",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -500,19 +478,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 543,
-      "price": 4435,
-      "availability": "Dec 24",
-      "source": "entrata",
-      "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
-    },
-    {
-      "building": "AVA High Line",
-      "unit": "Studio • 1 bath • 587 sqft",
-      "beds": 0,
-      "baths": 1,
-      "sqft": 587,
-      "price": 4515,
-      "availability": "Jan 12",
+      "price": 4315,
+      "availability": "Dec 25",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -522,8 +489,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 453,
-      "price": 4345,
-      "availability": "Dec 24",
+      "price": 4340,
+      "availability": "Dec 25",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -567,7 +534,7 @@
       "baths": 1,
       "sqft": 655,
       "price": 5625,
-      "availability": "Dec 24",
+      "availability": "Dec 25",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -578,7 +545,7 @@
       "baths": 1,
       "sqft": 730,
       "price": 5882,
-      "availability": "Dec 24",
+      "availability": "Dec 25",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -683,22 +650,11 @@
     },
     {
       "building": "Chelsea Canvas",
-      "unit": "4Q",
+      "unit": "10M",
       "beds": 1,
       "baths": 1,
       "sqft": null,
-      "price": 7400,
-      "availability": null,
-      "source": "generic",
-      "url": "https://chelseacanvasnyc.com/"
-    },
-    {
-      "building": "Chelsea Canvas",
-      "unit": "14E",
-      "beds": 1,
-      "baths": 1,
-      "sqft": null,
-      "price": 8000,
+      "price": 7600,
       "availability": null,
       "source": "generic",
       "url": "https://chelseacanvasnyc.com/"
