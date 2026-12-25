@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:34:11.265Z",
+  "generatedAt": "2026-12-25T17:31:50.424Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -33,13 +33,13 @@
       "name": "The Essex",
       "adapter": "jonah",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "The Artisan",
       "adapter": "jonah",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "The Ludlow",
@@ -358,7 +358,7 @@
       "name": "The Caledonia",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "AVA High Line",
