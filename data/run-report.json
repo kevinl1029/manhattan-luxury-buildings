@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:48:35.194Z",
+  "generatedAt": "2026-12-27T17:19:13.937Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -20,8 +20,9 @@
     {
       "name": "The Rollins",
       "adapter": "jonah",
-      "status": "ok",
-      "count": 4
+      "status": "error",
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "name": "The Suffolk",
@@ -32,14 +33,16 @@
     {
       "name": "The Essex",
       "adapter": "jonah",
-      "status": "ok",
-      "count": 3
+      "status": "error",
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "name": "The Artisan",
       "adapter": "jonah",
-      "status": "ok",
-      "count": 2
+      "status": "error",
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "name": "The Ludlow",
@@ -236,8 +239,9 @@
     {
       "name": "298 Mulberry",
       "adapter": "jonah",
-      "status": "ok",
-      "count": 0
+      "status": "error",
+      "count": 0,
+      "error": "fetch failed"
     },
     {
       "name": "227 Mulberry",
@@ -411,7 +415,7 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Chelsea Canvas",
@@ -573,7 +577,7 @@
       "name": "Tribeca Tower",
       "adapter": "related",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Truffles Tribeca",

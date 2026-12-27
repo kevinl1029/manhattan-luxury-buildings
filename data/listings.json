@@ -1,10 +1,7 @@
 {
-  "generatedAt": "2026-12-26T16:48:35.194Z",
-  "count": 60,
+  "generatedAt": "2026-12-27T17:19:13.937Z",
+  "count": 51,
   "byBuilding": {
-    "The Rollins": 4,
-    "The Essex": 3,
-    "The Artisan": 2,
     "Avalon Bowery Place I": 6,
     "The Houston": 6,
     "The Archive": 4,
@@ -15,111 +12,12 @@
     "AVA High Line": 6,
     "Avalon West Chelsea": 6,
     "Abington House": 1,
-    "Ruby Chelsea": 8,
+    "Ruby Chelsea": 7,
     "Chelsea Canvas": 1,
-    "Tribeca Tower": 2,
+    "Tribeca Tower": 3,
     "Tribeca Park": 1
   },
   "listings": [
-    {
-      "building": "The Rollins",
-      "unit": "09A",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 897,
-      "price": 7515,
-      "availability": "Available Now",
-      "source": "jonah",
-      "url": "https://therollinsnyc.com/floorplans/unit-1402fe82c463abc34346dad826473b37/"
-    },
-    {
-      "building": "The Rollins",
-      "unit": "16A",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 897,
-      "price": 7965,
-      "availability": "Available Now",
-      "source": "jonah",
-      "url": "https://therollinsnyc.com/floorplans/unit-52d8166ade1d83234b21611513102632/"
-    },
-    {
-      "building": "The Rollins",
-      "unit": "05J",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 893,
-      "price": 6865,
-      "availability": "Available Now",
-      "source": "jonah",
-      "url": "https://therollinsnyc.com/floorplans/unit-8064159a69d70a739480962cac4f5955/"
-    },
-    {
-      "building": "The Rollins",
-      "unit": "11K",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1108,
-      "price": 9165,
-      "availability": "Available Now",
-      "source": "jonah",
-      "url": "https://therollinsnyc.com/floorplans/unit-27486b26c033890ff758ab7bbc3d962b/"
-    },
-    {
-      "building": "The Essex",
-      "unit": "1809",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1104,
-      "price": 9375,
-      "availability": "Available Now",
-      "source": "jonah",
-      "url": "https://theessexnyc.com/floorplans/unit-43d384a1b40fb7fd7b17d67880f9b3ff/"
-    },
-    {
-      "building": "The Essex",
-      "unit": "2408",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 901,
-      "price": 7775,
-      "availability": "Available Now",
-      "source": "jonah",
-      "url": "https://theessexnyc.com/floorplans/unit-9737a90a8953364e2d1fbba458204a30/"
-    },
-    {
-      "building": "The Essex",
-      "unit": "2107",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 610,
-      "price": 5925,
-      "availability": "Available Dec 31",
-      "source": "jonah",
-      "url": "https://theessexnyc.com/floorplans/unit-887d3f9f9078bc63966934a3c2da33fc/"
-    },
-    {
-      "building": "The Artisan",
-      "unit": "2005",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 852,
-      "price": 7275,
-      "availability": "Available Dec 28",
-      "source": "jonah",
-      "url": "https://theartisannyc.com/floorplans/unit-b8e4367983e549c7723f37186a268b30/"
-    },
-    {
-      "building": "The Artisan",
-      "unit": "2308",
-      "beds": 1,
-      "baths": 1,
-      "sqft": 727,
-      "price": 6925,
-      "availability": "Available Jan 07",
-      "source": "jonah",
-      "url": "https://theartisannyc.com/floorplans/unit-e69811e590ecc81e1736243492a71646/"
-    },
     {
       "building": "Avalon Bowery Place I",
       "unit": "Studio • 1 bath • 431 sqft • Classic Package",
@@ -149,7 +47,7 @@
       "baths": 1,
       "sqft": 420,
       "price": 5065,
-      "availability": "Dec 27",
+      "availability": "Dec 28",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -254,14 +152,14 @@
     },
     {
       "building": "The Archive",
-      "unit": "#306",
+      "unit": "#505",
       "beds": 0,
       "baths": 2,
       "sqft": null,
-      "price": 8295,
+      "price": 8695,
       "availability": null,
       "source": "rockrose",
-      "url": "https://rockrose.com/listing/306-4/"
+      "url": "https://rockrose.com/listing/505-7/"
     },
     {
       "building": "The Archive",
@@ -276,6 +174,17 @@
     },
     {
       "building": "The Archive",
+      "unit": "#306",
+      "beds": 0,
+      "baths": 2,
+      "sqft": null,
+      "price": 8295,
+      "availability": null,
+      "source": "rockrose",
+      "url": "https://rockrose.com/listing/306-4/"
+    },
+    {
+      "building": "The Archive",
       "unit": "#739",
       "beds": 0,
       "baths": 1,
@@ -284,28 +193,6 @@
       "availability": null,
       "source": "rockrose",
       "url": "https://rockrose.com/listing/739/"
-    },
-    {
-      "building": "The Archive",
-      "unit": "#505",
-      "beds": 0,
-      "baths": 2,
-      "sqft": null,
-      "price": 8695,
-      "availability": null,
-      "source": "rockrose",
-      "url": "https://rockrose.com/listing/505-7/"
-    },
-    {
-      "building": "110 Horatio Street",
-      "unit": "#522",
-      "beds": 0,
-      "baths": 1,
-      "sqft": null,
-      "price": 5455,
-      "availability": null,
-      "source": "rockrose",
-      "url": "https://rockrose.com/listing/522-2/"
     },
     {
       "building": "110 Horatio Street",
@@ -317,6 +204,17 @@
       "availability": null,
       "source": "rockrose",
       "url": "https://rockrose.com/listing/215-2/"
+    },
+    {
+      "building": "110 Horatio Street",
+      "unit": "#522",
+      "beds": 0,
+      "baths": 1,
+      "sqft": null,
+      "price": 5455,
+      "availability": null,
+      "source": "rockrose",
+      "url": "https://rockrose.com/listing/522-2/"
     },
     {
       "building": "110 Horatio Street",
@@ -423,8 +321,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 525,
-      "price": 4158,
-      "availability": "Dec 27",
+      "price": 4153,
+      "availability": "Dec 28",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -434,8 +332,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 522,
-      "price": 4188,
-      "availability": "Dec 27",
+      "price": 4183,
+      "availability": "Dec 28",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -445,7 +343,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4188,
+      "price": 4183,
       "availability": "Jan 01",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
@@ -456,8 +354,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4208,
-      "availability": "Dec 27",
+      "price": 4203,
+      "availability": "Dec 28",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -467,8 +365,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 543,
-      "price": 4310,
-      "availability": "Dec 27",
+      "price": 4305,
+      "availability": "Dec 28",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -479,7 +377,7 @@
       "baths": 1,
       "sqft": 453,
       "price": 4345,
-      "availability": "Dec 27",
+      "availability": "Dec 28",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -523,7 +421,7 @@
       "baths": 1,
       "sqft": 655,
       "price": 5625,
-      "availability": "Dec 27",
+      "availability": "Dec 28",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -534,7 +432,7 @@
       "baths": 1,
       "sqft": 730,
       "price": 5882,
-      "availability": "Dec 27",
+      "availability": "Dec 28",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -606,17 +504,6 @@
     },
     {
       "building": "Ruby Chelsea",
-      "unit": "N-09B",
-      "beds": 1,
-      "baths": 1,
-      "sqft": null,
-      "price": 7238,
-      "availability": "2/19/2027",
-      "source": "rose",
-      "url": "https://availability.rosenyc.com/availability/hgpiehrt/"
-    },
-    {
-      "building": "Ruby Chelsea",
       "unit": "S-20B",
       "beds": 1,
       "baths": 1,
@@ -655,6 +542,17 @@
       "baths": 1,
       "sqft": null,
       "price": 5845,
+      "availability": "Now",
+      "source": "related",
+      "url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/tribeca-battery-park-city/tribeca-tower"
+    },
+    {
+      "building": "Tribeca Tower",
+      "unit": "Tribeca Tower: Alcove Studio, 1 Bath",
+      "beds": 0.5,
+      "baths": 1,
+      "sqft": null,
+      "price": 4995,
       "availability": "Now",
       "source": "related",
       "url": "https://www.relatedrentals.com/apartment-rentals/new-york-city/tribeca-battery-park-city/tribeca-tower"
