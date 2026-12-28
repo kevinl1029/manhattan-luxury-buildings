@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:19:13.937Z",
+  "generatedAt": "2026-12-28T21:22:10.160Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -20,9 +20,8 @@
     {
       "name": "The Rollins",
       "adapter": "jonah",
-      "status": "error",
-      "count": 0,
-      "error": "fetch failed"
+      "status": "ok",
+      "count": 4
     },
     {
       "name": "The Suffolk",
@@ -33,16 +32,14 @@
     {
       "name": "The Essex",
       "adapter": "jonah",
-      "status": "error",
-      "count": 0,
-      "error": "fetch failed"
+      "status": "ok",
+      "count": 3
     },
     {
       "name": "The Artisan",
       "adapter": "jonah",
-      "status": "error",
-      "count": 0,
-      "error": "fetch failed"
+      "status": "ok",
+      "count": 2
     },
     {
       "name": "The Ludlow",
@@ -241,7 +238,7 @@
       "adapter": "jonah",
       "status": "error",
       "count": 0,
-      "error": "fetch failed"
+      "error": "HTTP 403 for https://www.298mulberryst.com/floorplans/"
     },
     {
       "name": "227 Mulberry",
@@ -415,7 +412,7 @@
       "name": "Ruby Chelsea",
       "adapter": "rose",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Chelsea Canvas",
@@ -577,7 +574,7 @@
       "name": "Tribeca Tower",
       "adapter": "related",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Truffles Tribeca",
