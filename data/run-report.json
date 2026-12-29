@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:22:10.160Z",
+  "generatedAt": "2026-12-29T18:31:17.680Z",
   "byAdapter": {
     "jonah": 5,
     "rentcafe": 14,
@@ -39,7 +39,7 @@
       "name": "The Artisan",
       "adapter": "jonah",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "The Ludlow",

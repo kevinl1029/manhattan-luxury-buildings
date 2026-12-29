@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T21:22:10.160Z",
-  "count": 58,
+  "generatedAt": "2026-12-29T18:31:17.680Z",
+  "count": 57,
   "byBuilding": {
     "The Rollins": 4,
     "The Essex": 3,
-    "The Artisan": 2,
+    "The Artisan": 1,
     "Avalon Bowery Place I": 6,
     "The Houston": 6,
     "The Archive": 4,
@@ -100,17 +100,6 @@
     },
     {
       "building": "The Artisan",
-      "unit": "2005",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 852,
-      "price": 7475,
-      "availability": "Available Now",
-      "source": "jonah",
-      "url": "https://theartisannyc.com/floorplans/unit-b8e4367983e549c7723f37186a268b30/"
-    },
-    {
-      "building": "The Artisan",
       "unit": "2308",
       "beds": 1,
       "baths": 1,
@@ -149,7 +138,7 @@
       "baths": 1,
       "sqft": 420,
       "price": 5065,
-      "availability": "Dec 29",
+      "availability": "Dec 30",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -254,6 +243,17 @@
     },
     {
       "building": "The Archive",
+      "unit": "#505",
+      "beds": 0,
+      "baths": 2,
+      "sqft": null,
+      "price": 8695,
+      "availability": null,
+      "source": "rockrose",
+      "url": "https://rockrose.com/listing/505-7/"
+    },
+    {
+      "building": "The Archive",
       "unit": "#608",
       "beds": 0,
       "baths": 2,
@@ -284,17 +284,6 @@
       "availability": null,
       "source": "rockrose",
       "url": "https://rockrose.com/listing/739/"
-    },
-    {
-      "building": "The Archive",
-      "unit": "#505",
-      "beds": 0,
-      "baths": 2,
-      "sqft": null,
-      "price": 8695,
-      "availability": null,
-      "source": "rockrose",
-      "url": "https://rockrose.com/listing/505-7/"
     },
     {
       "building": "110 Horatio Street",
@@ -402,7 +391,7 @@
       "baths": 1,
       "sqft": null,
       "price": 5850,
-      "availability": "01/07",
+      "availability": "01/14",
       "source": "related",
       "url": "http://www.relatedrentals.com/apartment-rentals/new-york-city/chelsea/the-caledonia"
     },
@@ -412,8 +401,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 525,
-      "price": 4158,
-      "availability": "Dec 29",
+      "price": 4198,
+      "availability": "Dec 30",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -423,8 +412,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 522,
-      "price": 4188,
-      "availability": "Dec 29",
+      "price": 4228,
+      "availability": "Dec 30",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -434,7 +423,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4188,
+      "price": 4228,
       "availability": "Jan 01",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
@@ -445,8 +434,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4208,
-      "availability": "Dec 29",
+      "price": 4248,
+      "availability": "Dec 30",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -456,8 +445,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 543,
-      "price": 4310,
-      "availability": "Dec 29",
+      "price": 4350,
+      "availability": "Dec 30",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -467,7 +456,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 587,
-      "price": 4395,
+      "price": 4435,
       "availability": "Jan 12",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
@@ -478,8 +467,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 453,
-      "price": 4295,
-      "availability": "Dec 29",
+      "price": 4290,
+      "availability": "Dec 30",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -523,7 +512,7 @@
       "baths": 1,
       "sqft": 655,
       "price": 5625,
-      "availability": "Dec 29",
+      "availability": "Dec 30",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -534,7 +523,7 @@
       "baths": 1,
       "sqft": 730,
       "price": 5882,
-      "availability": "Dec 29",
+      "availability": "Dec 30",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
