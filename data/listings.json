@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:25:07.908Z",
+  "generatedAt": "2027-01-01T18:44:39.066Z",
   "count": 57,
   "byBuilding": {
     "The Rollins": 4,
@@ -94,7 +94,7 @@
       "baths": 1,
       "sqft": 610,
       "price": 5925,
-      "availability": "Available Now",
+      "availability": "Available Jan 04",
       "source": "jonah",
       "url": "https://theessexnyc.com/floorplans/unit-887d3f9f9078bc63966934a3c2da33fc/"
     },
@@ -149,7 +149,7 @@
       "baths": 1,
       "sqft": 420,
       "price": 5065,
-      "availability": "Jan 01",
+      "availability": "Jan 02",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-bowery-place"
     },
@@ -456,8 +456,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 525,
-      "price": 4103,
-      "availability": "Jan 01",
+      "price": 4128,
+      "availability": "Jan 02",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -467,8 +467,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4133,
-      "availability": "Jan 01",
+      "price": 4158,
+      "availability": "Jan 02",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -478,8 +478,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 522,
-      "price": 4133,
-      "availability": "Jan 01",
+      "price": 4158,
+      "availability": "Jan 02",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -489,8 +489,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 520,
-      "price": 4153,
-      "availability": "Jan 01",
+      "price": 4178,
+      "availability": "Jan 02",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -500,8 +500,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 543,
-      "price": 4255,
-      "availability": "Jan 01",
+      "price": 4280,
+      "availability": "Jan 02",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
     },
@@ -511,7 +511,7 @@
       "beds": 0,
       "baths": 1,
       "sqft": 543,
-      "price": 4290,
+      "price": 4310,
       "availability": "Mar 10",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line"
@@ -522,8 +522,8 @@
       "beds": 0,
       "baths": 1,
       "sqft": 453,
-      "price": 4290,
-      "availability": "Jan 01",
+      "price": 4355,
+      "availability": "Jan 02",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -556,7 +556,7 @@
       "baths": 1,
       "sqft": 655,
       "price": 5625,
-      "availability": "Jan 01",
+      "availability": "Jan 02",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
@@ -567,7 +567,7 @@
       "baths": 1,
       "sqft": 730,
       "price": 5882,
-      "availability": "Jan 01",
+      "availability": "Jan 02",
       "source": "entrata",
       "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/avalon-west-chelsea"
     },
